@@ -1,0 +1,6 @@
+{
+  "name": "SYNAPSE ORCHESTRATOR",
+  "description": "A hardware-aware local AI agentic orchestrator that detects system specs, handles neural routing, and manages local model lifecycles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
